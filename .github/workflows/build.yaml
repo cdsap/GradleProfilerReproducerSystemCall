@@ -29,5 +29,6 @@ jobs:
          curl -s "https://get.sdkman.io" | bash
          source "$HOME/.sdkman/bin/sdkman-init.sh"
          sdk install gradleprofiler
+         gradle-profiler --benchmark help
         env:
           DEVELOCITY_ACCESS_KEY: ${{ secrets.GE_TOKEN }}
