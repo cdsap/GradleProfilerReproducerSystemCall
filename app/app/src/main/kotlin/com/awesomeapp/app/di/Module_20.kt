@@ -1,0 +1,29 @@
+package com.awesomeapp.app.di
+
+import dagger.Module
+import dagger.Provides
+import dagger.hilt.InstallIn
+import dagger.hilt.components.SingletonComponent
+import javax.inject.Singleton
+import com.awesomeapp.app.Viewmodel20_1
+import com.awesomeapp.app.Activity20_2
+import com.awesomeapp.app.Activity20_3
+import com.awesomeapp.app.Fragment20_4
+import com.awesomeapp.app.Repository20_5
+import com.awesomeapp.app.Api20_6
+
+@Module
+@InstallIn(SingletonComponent::class)
+object Module_20 {
+    @Provides
+    @Singleton
+    fun provideRepository20_5(): Repository20_5 {
+        return Repository20_5()
+    }
+
+    @Provides
+    @Singleton
+    fun provideApi20_6(): Api20_6 {
+        return Api20_6()
+    }
+}
